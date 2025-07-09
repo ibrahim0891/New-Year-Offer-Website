@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header, main {
+    max-width: 1300px ;
+    margin: 0 auto;
+    margin-top: 2em;
+}
+
+main section{
+    margin-bottom: 120px;
+}
+
+.small-title{
+    font-size: 24px;
+    color: red;
+    margin-bottom: 16px;
+    font-family: sans-serif;
+    text-transform: uppercase;
+}
+
+.section-div-title{
+    font-size: 56px;
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-top: 16px;
+    margin-bottom: 22px;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.section-description{
+    line-height: 30px;
+    font-size: 16px;
+    margin-bottom: 48px;
+    color: #727272;
+    font-family: sans-serif;
+}
