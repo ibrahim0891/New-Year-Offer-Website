@@ -1,0 +1,32 @@
+.location-section {
+    background: linear-gradient(#ff000020, #ff000000);
+    height: 480px;
+    text-align: center;
+    padding: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 2rem;
+}
+
+.location-section p {
+    line-height: 1.5em;
+    font-size: 32px;
+    font-weight: 700;
+    font-family: sans-serif;
+    margin-bottom: 48px;
+}
+
+.location-section p span{
+    color: red;
+}
+.location-section button{
+    background-color: red;
+    color: white;
+    text-transform: uppercase;
+    padding: 1rem 2rem;
+    font-weight: bold;
+    border:none; 
+    border-radius: 8px;
+}

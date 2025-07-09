@@ -1,0 +1,56 @@
+footer {
+    width: 100%;
+    background-color: #070211;
+    color: white;
+}
+
+footer .wrapper {
+    max-width: 1320px;
+    padding: 120px;
+    margin: auto;
+}
+footer .info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .info,
+.copyright-text {
+    color: snow;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 40px;
+    font-family: sans-serif;
+}
+
+footer .social-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 48px;
+    margin: 50px auto;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.109);
+    border-top: 1px solid rgba(255, 255, 255, 0.109);
+}
+
+footer .social-icons img {
+    border-radius: 999px;
+    width: 64px;
+    height: 64px;
+}
+
+footer .copyright-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .copyright-section button {
+    text-decoration: underline;
+    background-color: transparent;
+    color: white;
+    font-size: 24px;
+    border: none;
+}

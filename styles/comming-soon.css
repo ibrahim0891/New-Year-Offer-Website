@@ -1,0 +1,20 @@
+.coming-soon{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6rem;
+}
+
+.coming-soon > *{
+    width: 33%;
+}
+
+
+.coming-soon div.center img {
+    padding: 2rem;
+    background-color: white;
+    border: 1rem solid red;
+    border-radius: 999px;
+    margin-right: 120px;
+}
+

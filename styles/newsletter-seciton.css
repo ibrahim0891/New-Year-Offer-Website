@@ -1,0 +1,31 @@
+
+.newsletter{
+    text-align: center;
+    background-color: #fff2f2;
+    padding: 80px ;
+}
+
+.newsletter form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.newsletter form input , button.submit  {
+    padding: 25px 30px;
+    border: none; 
+}
+.newsletter form input{
+    border-top-left-radius: 100px ;
+    border-bottom-left-radius: 100px ;
+    color: #d1d1d1;
+    width: calc(648px - 210px);
+}
+.newsletter form button{
+    border-top-right-radius: 100px ;
+    border-bottom-right-radius: 100px ;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    width: 210px;
+}
